@@ -32,20 +32,20 @@
   funfact: I’ve been to over 20 concerts, including performances by Lauryn Hill, Tyler the Creator, and Metallica!
 
 - title: "Anna Yegorova"
-  id: "mccarthy"
-  bio: "in progress"
-  image: "/static/img/ppl/monster_TBD.png"
+  id: "yegorova"
+  bio: "I am an undergraduate student at the University of Maryland, College Park, majoring in Bioengineering. In the Visual System Development Lab, I am exploring how the optokinetic response of zebrafish is influenced by contrast, color, and opsin expression."
+  image: "/static/img/ppl/Yegorova.jpg"
   monster: "/static/img/ppl/monster_AY.png"
   email: undisclosed (a) terpmail.umd.edu
-  funfact: in progress
+  funfact: I love to paint, especially with watercolors and oil paint.
 
 - title: "Amanda Dorsey"
-  id: "mccarthy"
-  bio: "in progress"
-  image: "/static/img/ppl/monster_TBD.png"
+  id: "dorsey"
+  bio: "I am an undergraduate at the University of Maryland, majoring in biological sciences. I am a member of the Life Sciences Scholars Program and on the pre-med track. In the lab, I measure how cone misexpression affects larval zebrafish's ability to track moving stimuli using the optokinetic response."
+  image: "/static/img/ppl/Dorsey.jpg"
   monster: "/static/img/ppl/monster_AD.png"
   email: undisclosed (a) terpmail.umd.edu
-  funfact: in progress
+  funfact: I enjoy crafting with any materials I can find.
 
 
 
